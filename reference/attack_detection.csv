@@ -1,0 +1,11 @@
+﻿attack_name,events,detected,recall
+AnonymousS3Calls,17,5,0.29411764705882354
+AnonymousS3PentestWeirdAPIs,25,11,0.44
+FullPersistenceCreationChain,10,10,1.0
+MassDeleteMultipleBuckets,510,501,0.9823529411764705
+MassDeleteSingleBucket,302,301,0.9966887417218543
+MassGetMultipleBuckets,535,501,0.9364485981308411
+MassGetSingleBucket,123,121,0.983739837398374
+MassPutMultipleBuckets,542,431,0.7952029520295203
+MassPutSingleBucket,520,500,0.9615384615384616
+RootFederationTokenGeneration,1,1,1.0
